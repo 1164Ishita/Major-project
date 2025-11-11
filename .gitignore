@@ -1,0 +1,4 @@
+myvenv/
+*.h5
+*.hdf5
+*.dll
